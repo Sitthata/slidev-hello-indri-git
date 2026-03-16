@@ -23,6 +23,7 @@ cd <ชื่อ repo>
 ```
 
 3. สมาชิกที่เหลือ **clone repo เดียวกัน**
+4. 📎 ตัวอย่าง repo: [hello-indri-git-workshop](https://github.com/Sitthata/hello-indri-git-workshop)
 
 </v-clicks>
 
