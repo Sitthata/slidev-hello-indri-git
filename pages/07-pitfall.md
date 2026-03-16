@@ -10,13 +10,13 @@ zoom: 0.78
 
 # Feature Branch ไม่ควรอยู่นานเกิน 1-2 วัน!
 
-<div class="grid grid-cols-2 gap-6 mt-6">
+<div class="gap-6 mt-6">
 
 <div>
 
 ### ❌ Branch อยู่นาน = หายนะ
 
-```mermaid {scale: 0.55}
+```mermaid {scale: 1.5}
 gitGraph
     commit id: "start"
     branch feature/big-change
@@ -57,7 +57,7 @@ gitGraph
 </div>
 
 ---
-zoom: 0.82
+zoom: 0.90
 ---
 
 # วิธีป้องกัน Conflict
@@ -87,4 +87,41 @@ Pull Request ที่ดี = **ไม่เกิน 200-300 บรรทั�
 
 <div v-click class="mt-4 p-3 bg-red-900/30 rounded-lg text-center">
 🚨 <strong>ยิ่ง branch อยู่นาน ยิ่ง merge ยาก — แตก task เล็กๆ แล้ว merge บ่อยๆ!</strong>
+</div>
+
+---
+layout: center
+---
+
+# แต่สุดท้าย... Conflict ก็ต้องเกิด 💥
+
+<div class="mt-6 text-lg">
+
+<v-clicks>
+
+ถึงจะคุยกันดีแค่ไหน ถึงจะ pull บ่อยแค่ไหน
+
+**Conflict มันเป็นเรื่องปกติ** — ไม่ต้องตกใจ
+
+</v-clicks>
+
+</div>
+
+<div v-click class="mt-8 p-6 bg-red-900/40 rounded-xl text-center">
+
+### 🦶 กฎเหล็ก: หา "เจ้าของตีน" ก่อน merge
+
+<div class="mt-4 text-lg">
+จะ merge อะไร → <strong>เดินไปหาคนที่เขียน code นั้น</strong><br>
+ถามว่า <strong>"อันไหนควรเก็บ อันไหนควรทิ้ง?"</strong>
+</div>
+
+</div>
+
+<div v-click class="mt-6 p-4 bg-yellow-900/30 rounded-lg">
+
+**ถ้าไม่คุยกับเจ้าของ code แล้ว merge เอง → เหยียบตีนคนอื่นเละ** 🩸
+
+Conflict ที่ดี = แก้ร่วมกับคนที่เขียน → รู้ว่าอะไรควร keep อะไรควร discard
+
 </div>

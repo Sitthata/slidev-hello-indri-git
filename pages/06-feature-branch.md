@@ -41,7 +41,7 @@ zoom: 0.8
 
 # เมื่อไหร่ใช้ Single vs Feature Branch?
 
-<div class="mt-6">
+<br>
 
 | | Single Branch | Feature Branch |
 |--|:---:|:---:|
@@ -51,103 +51,6 @@ zoom: 0.8
 | **ความเร็ว** | ⚡ เร็วมาก | 🐢 ช้ากว่า |
 | **ความปลอดภัย** | ⚠️ ต่ำกว่า | ✅ สูง |
 | **Code Review** | ไม่ค่อยมี | ✅ ผ่าน PR |
-
-</div>
-
-<div v-click class="mt-6 p-4 bg-yellow-900/30 rounded-lg text-center text-lg">
-
-🎯 **เริ่มต้นด้วย Single Branch** → พอโปรเจคโตขึ้น ค่อยเปลี่ยนเป็น Feature Branch
-
-</div>
-
----
----
-
-# เมื่อไหร่ใช้ Single vs Feature Branch?
-
-<div class="mt-6">
-
-| | Single Branch | Feature Branch |
-|--|:---:|:---:|
-| **ขนาดทีม** | 1-3 คน | 3+ คน |
-| **ความซับซ้อน** | feature เล็กๆ | feature ใหญ่ |
-| **เวลาทำ** | ไม่กี่ชั่วโมง | 1-2 วัน |
-| **ความเร็ว** | ⚡ เร็วมาก | 🐢 ช้ากว่า |
-| **ความปลอดภัย** | ⚠️ ต่ำกว่า | ✅ สูง |
-| **Code Review** | ไม่ค่อยมี | ✅ ผ่าน PR |
-
-</div>
-
-<div v-click class="mt-6 p-4 bg-yellow-900/30 rounded-lg text-center text-lg">
-
-🎯 **เริ่มต้นด้วย Single Branch** → พอโปรเจคโตขึ้น ค่อยเปลี่ยนเป็น Feature Branch
-
-</div>
-
----
---
-
-# เมื่อไหร่ใช้ Single vs Feature Branch?
-
-<div class="mt-6">
-
-| | Single Branch | Feature Branch |
-|--|:---:|:---:|
-| **ขนาดทีม** | 1-3 คน | 3+ คน |
-| **ความซับซ้อน** | feature เล็กๆ | feature ใหญ่ |
-| **เวลาทำ** | ไม่กี่ชั่วโมง | 1-2 วัน |
-| **ความเร็ว** | ⚡ เร็วมาก | 🐢 ช้ากว่า |
-| **ความปลอดภัย** | ⚠️ ต่ำกว่า | ✅ สูง |
-| **Code Review** | ไม่ค่อยมี | ✅ ผ่าน PR |
-
-</div>
-
-<div v-click class="mt-6 p-4 bg-yellow-900/30 rounded-lg text-center text-lg">
-
-🎯 **เริ่มต้นด้วย Single Branch** → พอโปรเจคโตขึ้น ค่อยเปลี่ยนเป็น Feature Branch
-
-</div>
-
----
-
-
-# เมื่อไหร่ใช้ Single vs Feature Branch?
-
-<div class="mt-6">
-
-| | Single Branch | Feature Branch |
-|--|:---:|:---:|
-| **ขนาดทีม** | 1-3 คน | 3+ คน |
-| **ความซับซ้อน** | feature เล็กๆ | feature ใหญ่ |
-| **เวลาทำ** | ไม่กี่ชั่วโมง | 1-2 วัน |
-| **ความเร็ว** | ⚡ เร็วมาก | 🐢 ช้ากว่า |
-| **ความปลอดภัย** | ⚠️ ต่ำกว่า | ✅ สูง |
-| **Code Review** | ไม่ค่อยมี | ✅ ผ่าน PR |
-
-</div>
-
-<div v-click class="mt-6 p-4 bg-yellow-900/30 rounded-lg text-center text-lg">
-
-🎯 **เริ่มต้นด้วย Single Branch** → พอโปรเจคโตขึ้น ค่อยเปลี่ยนเป็น Feature Branch
-
-</div>
-
----
-
-# เมื่อไหร่ใช้ Single vs Feature Branch?
-
-<div class="mt-6">
-
-| | Single Branch | Feature Branch |
-|--|:---:|:---:|
-| **ขนาดทีม** | 1-3 คน | 3+ คน |
-| **ความซับซ้อน** | feature เล็กๆ | feature ใหญ่ |
-| **เวลาทำ** | ไม่กี่ชั่วโมง | 1-2 วัน |
-| **ความเร็ว** | ⚡ เร็วมาก | 🐢 ช้ากว่า |
-| **ความปลอดภัย** | ⚠️ ต่ำกว่า | ✅ สูง |
-| **Code Review** | ไม่ค่อยมี | ✅ ผ่าน PR |
-
-</div>
 
 <div v-click class="mt-6 p-4 bg-yellow-900/30 rounded-lg text-center text-lg">
 

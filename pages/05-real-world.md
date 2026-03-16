@@ -75,7 +75,7 @@ zoom: 0.75
 
 # git pull --rebase คืออะไร?
 
-<div class="grid grid-cols-2 gap-6 mt-4">
+<div class="gap-6 mt-4">
 
 <div>
 
